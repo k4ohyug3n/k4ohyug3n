@@ -1,22 +1,20 @@
-<p align="center">
-  <img src="./kaoh.gif" width="100%" alt="Animated banner: the K.O mark is built from code, lightning strikes, and it comes alive next to the name KAÓH">
-</p>
+<p align="center"><img src="./kaoh.gif" width="100%" alt="Animated banner: the K.O mark is built from code, lightning strikes, and it comes alive next to the name KAÓH"></p>
 
-```console
-$ whoami
-Kaóh. Student and self-taught builder from Itacoatiara, Amazonas, Brazil.
+<p align="center"><img src="./about.svg" width="100%" alt="About: Kaóh, from Itacoatiara, Amazonas, Brazil. Student and self-taught builder. Building Ousar Wear, a clothing store website. Learning programming."></p>
 
-$ now --building
-Ousar Wear      a clothing store website with a mascot, 3D and an arcade
+<p align="center"><img src="./ousar-wear.gif" width="100%" alt="Project 01: Ousar Wear, a clothing store website in development. Storefront with orders by WhatsApp, a 3D T-shirt you can pull, an arcade with 4 original games, and Dare, a mascot who picks looks. Private repository."></p>
 
-$ now --learning
-programming     one commit at a time
-```
+<details>
+<summary><b>How Ousar Wear is built</b></summary>
+<br>
 
-### What I work with
+- **No framework, no build step.** Plain HTML, CSS and JavaScript.
+- **3D in the browser.** The T-shirt runs on Three.js and only loads when you get close to it.
+- **Orders through WhatsApp.** The bag turns into a ready-to-send WhatsApp message.
+- **Three themes.** Ousar, Floresta and Rio.
 
-`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Three.js` &nbsp; `Blender` &nbsp; `Git`
+</details>
 
-### Ousar Wear
+<p align="center"><img src="./stack.svg" width="100%" alt="Stack. Code: HTML, CSS, JavaScript. 3D: Three.js, Blender. Tools: Git, GitHub, Claude Code."></p>
 
-A store website written in plain HTML, CSS and JavaScript. It has a storefront, orders through WhatsApp, a 3D T-shirt you can pull, and an arcade with four original games. The repository is private while the store is being built.
+<p align="center"><img src="./footer.svg" width="100%" alt=""></p>

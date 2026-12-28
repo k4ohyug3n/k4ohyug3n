@@ -15,6 +15,8 @@
 
 </details>
 
+<p align="center"><img src="./arcade.svg" width="100%" alt="Arcade, four original browser games. Fora do Básico: space shooter played on the beat. Guerra de Novelos: yarn-ball bombs in tight arenas. Justa dos Retalhos: patchwork knights, one lance each. Prédio Sem Fim: endless roguelike, floor after floor."></p>
+
 <p align="center"><img src="./stack.svg" width="100%" alt="Stack. Code: HTML, CSS, JavaScript. 3D: Three.js, Blender. Tools: Git, GitHub, Claude Code."></p>
 
 <p align="center"><img src="./footer.svg" width="100%" alt=""></p>
